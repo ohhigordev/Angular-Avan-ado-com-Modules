@@ -20,6 +20,5 @@
       "descricao": "teste",
       "id": "Htd1CDwLCJk"
     }
-  ],
-  "$schema": "./node_modules/json-server/schema.json"
+  ] 
 }
