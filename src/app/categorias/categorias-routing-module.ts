@@ -1,11 +1,11 @@
 import { NgModule } from '@angular/core';
 import { RouterModule, Routes } from '@angular/router';
-import { Categoria } from './categoria';
+import { CategoriaComponent } from './categoria/categoria';
 
 const routes: Routes = [
   {
-    path:'',
-    component:Categoria
+    path: '',
+    component: CategoriaComponent
   }
 ];
 

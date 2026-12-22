@@ -13,9 +13,8 @@ import { provideHttpClient, withFetch } from '@angular/common/http'
     AppRoutingModule
   ],
   providers: [
-    provideBrowserGlobalErrorListeners(),
     provideHttpClient(withFetch())
   ],
   bootstrap: [App]
 })
-export class AppModule { }
+export class AppModule { }  
